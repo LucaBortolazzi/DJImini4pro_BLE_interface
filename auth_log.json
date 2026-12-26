@@ -1,0 +1,114 @@
+[
+  {
+    "ts": "2026-12-24T12:09:40.751008+00:00",
+    "dir": "tx",
+    "name": "APP_IDENTIFY",
+    "cmd_set": "0x7",
+    "cmd_id": null,
+    "hex": "552204ea020701004007450c6861636b65642d555549443107444a4920466c792b83"
+  },
+  {
+    "ts": "2026-12-24T12:09:40.898291+00:00",
+    "dir": "rx",
+    "name": "APP_IDENTIFY",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 1,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 69,
+      "payload": "0001",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-24T12:09:41.969833+00:00",
+    "dir": "tx",
+    "name": "GET SSID",
+    "cmd_set": "0x7",
+    "cmd_id": "0x7",
+    "hex": "550d043302070200400707c1c6"
+  },
+  {
+    "ts": "2026-12-24T12:09:42.117346+00:00",
+    "dir": "rx",
+    "name": "GET SSID",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 2,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 7,
+      "payload": "0012444a492d4d494e49342d50726f2d31463130",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-24T12:09:43.189229+00:00",
+    "dir": "tx",
+    "name": "GET PSK",
+    "cmd_set": "0x7",
+    "cmd_id": "0xe",
+    "hex": "550d04330207030040070e4450"
+  },
+  {
+    "ts": "2026-12-24T12:09:43.335252+00:00",
+    "dir": "rx",
+    "name": "GET PSK",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 3,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 14,
+      "payload": "000c6d4d47434c425a3959784751",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-24T12:09:44.408203+00:00",
+    "dir": "tx",
+    "name": "GET MAC",
+    "cmd_set": "0x7",
+    "cmd_id": "0xc",
+    "hex": "550d04330207040040070c8a43"
+  },
+  {
+    "ts": "2026-12-24T12:09:44.506282+00:00",
+    "dir": "rx",
+    "name": "GET MAC",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 4,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 12,
+      "payload": "0058b858621f10",
+      "status": 0
+    }
+  }
+]

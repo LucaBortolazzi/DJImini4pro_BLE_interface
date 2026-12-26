@@ -1,0 +1,366 @@
+[
+  {
+    "ts": "2026-12-21T11:55:07.062632+00:00",
+    "dir": "tx",
+    "name": "GET Country Code",
+    "cmd_set": "0x7",
+    "cmd_id": "0x19",
+    "hex": "550d043302070100400719f222"
+  },
+  {
+    "ts": "2026-12-21T11:55:07.160323+00:00",
+    "dir": "rx",
+    "name": "GET Country Code",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 1,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 25,
+      "payload": "00495400",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:08.232459+00:00",
+    "dir": "tx",
+    "name": "GET Channel",
+    "cmd_set": "0x7",
+    "cmd_id": "0x2c",
+    "hex": "550d04330207020040072c1059"
+  },
+  {
+    "ts": "2026-12-21T11:55:08.379636+00:00",
+    "dir": "rx",
+    "name": "GET Channel",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 2,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 44,
+      "payload": "0095",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:09.451522+00:00",
+    "dir": "tx",
+    "name": "GET Version",
+    "cmd_set": "0x0",
+    "cmd_id": "0x1",
+    "hex": "550d043302070300400001bbe5"
+  },
+  {
+    "ts": "2026-12-21T11:55:09.597558+00:00",
+    "dir": "rx",
+    "name": "GET Version",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 3,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 0,
+      "cmd_id": 1,
+      "payload": "00302e30302e31352e36372c2d303234303331333231313233350000",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:10.669031+00:00",
+    "dir": "tx",
+    "name": "GET Country Code",
+    "cmd_set": "0x7",
+    "cmd_id": "0x19",
+    "hex": "550d043302070400400719a604"
+  },
+  {
+    "ts": "2026-12-21T11:55:10.816132+00:00",
+    "dir": "rx",
+    "name": "GET Country Code",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 4,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 25,
+      "payload": "00495400",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:11.888638+00:00",
+    "dir": "tx",
+    "name": "GET Channel",
+    "cmd_set": "0x7",
+    "cmd_id": "0x2c",
+    "hex": "550d04330207050040072ccc69"
+  },
+  {
+    "ts": "2026-12-21T11:55:12.035588+00:00",
+    "dir": "rx",
+    "name": "GET Channel",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 5,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 44,
+      "payload": "0095",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:13.107653+00:00",
+    "dir": "tx",
+    "name": "GET Band",
+    "cmd_set": "0x7",
+    "cmd_id": "0x44",
+    "hex": "550d0433020706004007444e9b"
+  },
+  {
+    "ts": "2026-12-21T11:55:13.254624+00:00",
+    "dir": "rx",
+    "name": "GET Band",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 6,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 68,
+      "payload": "000101",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:14.326651+00:00",
+    "dir": "tx",
+    "name": "GET WiFi/BT status",
+    "cmd_set": "0x7",
+    "cmd_id": "0x52",
+    "hex": "550d043302070700400752bde5"
+  },
+  {
+    "ts": "2026-12-21T11:55:14.424326+00:00",
+    "dir": "rx",
+    "name": "GET WiFi/BT status",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 7,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 82,
+      "payload": "000101",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:15.496344+00:00",
+    "dir": "tx",
+    "name": "GET RSSI",
+    "cmd_set": "0x7",
+    "cmd_id": "0xa",
+    "hex": "550d04330207080040070a8c51"
+  },
+  {
+    "ts": "2026-12-21T11:55:15.642586+00:00",
+    "dir": "rx",
+    "name": "GET RSSI",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 8,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 10,
+      "payload": "000100",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:16.715657+00:00",
+    "dir": "tx",
+    "name": "GET SSID",
+    "cmd_set": "0x7",
+    "cmd_id": "0x7",
+    "hex": "550d0433020709004007072d81"
+  },
+  {
+    "ts": "2026-12-21T11:55:16.861556+00:00",
+    "dir": "rx",
+    "name": "GET SSID",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 9,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 7,
+      "payload": "e4",
+      "status": 228
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:17.934229+00:00",
+    "dir": "tx",
+    "name": "GET PSK",
+    "cmd_set": "0x7",
+    "cmd_id": "0xe",
+    "hex": "550d043302070a0040070e2001"
+  },
+  {
+    "ts": "2026-12-21T11:55:18.080724+00:00",
+    "dir": "rx",
+    "name": "GET PSK",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 10,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 14,
+      "payload": "e4",
+      "status": 228
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:19.152598+00:00",
+    "dir": "tx",
+    "name": "GET MAC",
+    "cmd_set": "0x7",
+    "cmd_id": "0xc",
+    "hex": "550d043302070b0040070c7629"
+  },
+  {
+    "ts": "2026-12-21T11:55:19.302170+00:00",
+    "dir": "rx",
+    "name": "GET MAC",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 11,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 12,
+      "payload": "e4",
+      "status": 228
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:20.371281+00:00",
+    "dir": "tx",
+    "name": "GET Country Code",
+    "cmd_set": "0x7",
+    "cmd_id": "0x19",
+    "hex": "550d043302070c00400719865e"
+  },
+  {
+    "ts": "2026-12-21T11:55:20.517635+00:00",
+    "dir": "rx",
+    "name": "GET Country Code",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 12,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 25,
+      "payload": "00495400",
+      "status": 0
+    }
+  },
+  {
+    "ts": "2026-12-21T11:55:21.589287+00:00",
+    "dir": "tx",
+    "name": "GET Channel",
+    "cmd_set": "0x7",
+    "cmd_id": "0x2c",
+    "hex": "550d043302070d0040072cec33"
+  },
+  {
+    "ts": "2026-12-21T11:55:21.687523+00:00",
+    "dir": "rx",
+    "name": "GET Channel",
+    "parsed": {
+      "ok": true,
+      "sender": 0,
+      "sender_type": 7,
+      "receiver": 0,
+      "receiver_type": 2,
+      "seq": 13,
+      "cmd_type": 1,
+      "ack_type": 2,
+      "enc_type": 0,
+      "cmd_set": 7,
+      "cmd_id": 44,
+      "payload": "0095",
+      "status": 0
+    }
+  }
+]
